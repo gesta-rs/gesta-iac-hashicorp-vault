@@ -9,11 +9,12 @@
 
 ```toml
 [dependencies]
-gesta-iac-hashicorp-vault = "0.1"
+gesta-iac-hashicorp-vault = "0.2"
 ```
 
 | `gesta-iac-hashicorp-vault` | `gesta-iac` |
 |---|---|
+| 0.2 | 0.4 |
 | 0.1 | 0.3 |
 
 OpenBao works the same way.
